@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, useEffect } from "react";
-import { ClipboardPaste, Scissors, Copy, Pencil, Eraser, PaintBucket, Type, Search, Pipette, Minus, Square, Circle, Save } from "lucide-react";
+import { ClipboardPaste, Scissors, Copy, Pencil, Eraser, PaintBucket, Type, Search, Pipette, Minus, Square, Circle, Save, Undo, Redo } from "lucide-react";
 import Image from "next/image";
 
 type Tool = 'pencil' | 'eraser' | 'line' | 'rect' | 'circle' | 'fill';
@@ -338,19 +338,5 @@ export default function Paint() {
         </div>
       </div>
     </div>
-  );
-}
-
-// Icons
-function Undo(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
-      <path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/>
-    </svg>
-  );
-}
-function Redo(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg {...props} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7"/></svg>
   );
 }

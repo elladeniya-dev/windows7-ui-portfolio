@@ -545,7 +545,7 @@ function ShutdownButton() {
   );
 }
 
-function SearchResultsList({ results, open }: { results: { id: string, title: string, icon: string, componentId?: string }[], open: (id: string, title: string, componentId?: string) => void }) {
+function SearchResultsList({ results, open }: { results: { id: string, title: string, icon: string, componentId?: string }[], open: (id: string, title: string, componentId: string, opts?: object) => void }) {
   if (results.length === 0) {
     return (
       <div style={{ padding: '24px 16px', color: '#666', textAlign: 'center', fontSize: '12px', fontFamily: FONT }}>
@@ -562,7 +562,7 @@ function SearchResultsList({ results, open }: { results: { id: string, title: st
         Programs ({results.length})
       </div>
       {results.map(app => (
-        <LeftAppItem key={app.id} icon={app.icon} label={app.title} onClick={() => open(app.id, app.title, app.componentId)} />
+        <LeftAppItem key={app.id} icon={app.icon} label={app.title} onClick={() => open(app.id, app.title, app.componentId || 'dialog-not-implemented')} />
       ))}
     </div>
   );
