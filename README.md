@@ -1,30 +1,106 @@
-# Windows XP Developer Portfolio 🪟
+<div align="center">
+  <img src="public/win7/Windows%20Defender/MsMpRes_103.ico" alt="Logo" width="80" height="80">
+  <h3 align="center">Win7 Web Portfolio</h3>
 
-An interactive, web-based Windows XP desktop experience serving as my personal developer portfolio. Built to demonstrate advanced front-end architecture, global state management, and complex DOM interactions.
+  <p align="center">
+    A nostalgic, fully functional Windows 7 clone in the browser built to showcase advanced frontend engineering.
+    <br />
+    <a href="https://windows7-ui-portfolio-e2sz.vercel.app"><strong>View Demo »</strong></a>
+    <br />
+  </p>
+</div>
 
-## 🚀 Live Demo
-[Insert Vercel Link Here]
+---
 
-## 🛠️ Tech Stack
-* **Framework:** Next.js (React)
-* **Styling:** Tailwind CSS
-* **State Management:** Zustand
-* **Window Physics:** react-rnd (Draggable & Resizable components)
-* **Deployment:** Vercel
+## 🚀 About The Project
 
-## ⚙️ Core System Features
-* **Window Management System:** A custom Zustand store handling stacking contexts (`z-index`), active states, and minimize/maximize logic for multiple overlapping windows.
-* **Component Architecture:** Reusable `Window` wrappers that can render any payload (Notepad, IE6, custom folders).
-* **XP Luna Theme:** Pixel-perfect Tailwind configurations mimicking the classic Windows XP aesthetic.
-* **Interactive Desktop:** Draggable desktop icons and a fully functioning Start Menu.
+This project is an interactive developer portfolio designed to replicate the classic Windows 7 desktop environment. It serves as a technical showcase of complex state management, custom UI engineering, and modern web development practices.
 
-## 📂 Simulated OS Contents
-* **My Computer (Tech Stack):** Exploring my core backend and frontend technologies (Spring Boot, Next.js, Astro, FastAPI, Vue.js).
-* **Command Prompt (Skills):** Interactive terminal executing basic read commands.
-* **My Documents (Projects):** Folders containing recent full-stack builds and system architecture projects.
+Instead of a standard scrolling website, visitors can explore my experience and projects by interacting with a fully functional operating system within their browser.
 
-## 💻 Local Setup
+### ✨ Key Features
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/elladeniya-dev/winxp-portfolio.git](https://github.com/elladeniya-dev/winxp-portfolio.git)
+* **Custom Window Manager:** Complete windowing system supporting dragging, resizing, maximizing, minimizing, and Z-index stacking (bringing windows to front).
+* **Global State Management:** Powered by Zustand to seamlessly manage the taskbar, open applications, and desktop icons.
+* **Classic Applications Built from Scratch:**
+  * 🃏 **Solitaire:** Fully playable card game with Fisher-Yates shuffling, drag-and-drop validation, and win detection.
+  * ♟️ **Chess:** Interactive chess engine with a playable AI opponent.
+  * 🎨 **MS Paint:** A functional drawing canvas supporting colors, brush sizes, and erasing.
+  * 📄 **Wordpad (Resume):** A rich-text styled viewer for my professional resume.
+  * 📁 **Windows Explorer:** A file manager interface showcasing my GitHub projects.
+* **Authentic Aero UI:** Pixel-perfect CSS styling, complete with start menu animations, taskbar previews, and system tray functionalities.
+* **Performance Optimized:** Built on Next.js with strict TypeScript typing, ensuring zero cascading renders and fast load times.
+
+### 🛠️ Built With
+
+* [Next.js (App Router)](https://nextjs.org/)
+* [React 19](https://reactjs.org/)
+* [TypeScript](https://www.typescriptlang.org/)
+* [Zustand](https://github.com/pmndrs/zustand) (State Management)
+* [Lucide React](https://lucide.dev/) (Icons)
+
+---
+
+## 💻 Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+* Node.js (v18.17 or higher recommended)
+* npm or yarn
+
+### Installation
+
+1. Clone the repo
+   ```sh
+   git clone https://github.com/elladeniya-dev/windows7-ui-portfolio.git
+   ```
+2. Navigate to the project directory
+   ```sh
+   cd winxp-portfolio
+   ```
+3. Install NPM packages
+   ```sh
+   npm install
+   ```
+4. Start the development server
+   ```sh
+   npm run dev
+   ```
+5. Open your browser and visit `http://localhost:3000`
+
+---
+
+## 📂 Project Structure
+
+* `/app` - Next.js routing, layouts, and global CSS.
+* `/components/desktop` - Core OS components (Taskbar, Start Menu, Window Manager, Icons).
+* `/components/apps` - Individual application components (Solitaire, Paint, Internet Explorer, etc.).
+* `/store` - Zustand stores for managing global desktop state.
+* `/public` - Static assets, sounds, and authentic Windows 7 icons.
+
+---
+
+## 👨‍💻 About Me
+
+**Gividu Elladeniya** - *Full-Stack Developer*
+
+I am a dedicated Full-Stack Developer and Information Technology undergraduate with a passion for building scalable, secure, and user-focused web applications.
+
+* [LinkedIn](https://www.linkedin.com/in/gividuelladeniya)
+* [GitHub](https://github.com/elladeniya-dev)
+
+---
+
+## ⚠️ Disclaimer
+
+This is a fan-made, open-source portfolio project and is **not** affiliated with, endorsed by, or sponsored by Microsoft Corporation. 
+
+Windows, the Windows logo, and classic application designs are registered trademarks of Microsoft Corporation. All icons and sound assets belong to their respective owners and are used here purely for non-commercial, educational, and portfolio demonstration purposes.
+
+---
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information. (Note: This license applies only to the source code written for this project, not to any Microsoft trademarks or assets).
